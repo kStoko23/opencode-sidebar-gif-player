@@ -1,0 +1,18 @@
+{
+  "name": "opencode-whiplash",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenCode TUI plugin: animated Braille art in the sidebar while an agent is working, a still image when idle.",
+  "type": "module",
+  "exports": {
+    "./tui": "./tui.tsx"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  }
+}
